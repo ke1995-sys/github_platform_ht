@@ -1,0 +1,17 @@
+{
+  "username": "zhichunlin",
+  "password": "你的明文密码",
+  "runtime": "test",
+  "company_cid": 2007177,
+  "client_ip": "58.34.129.106",
+  "mail_detail": {
+    "m_id": 3872515,
+    "type": "details"
+  },
+  "mail_search": {
+    "subject": "自动化",
+    "is_directory": 0,
+    "mail_address": "test@ali.fmx.im",
+    "sticky_flag": "0,1"
+  }
+}
